@@ -31,6 +31,7 @@
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
+- [Portals for Obsidian](https://github.com/samaraliwarsi/obsidian-portals): .md
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
