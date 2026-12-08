@@ -5,6 +5,7 @@
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
