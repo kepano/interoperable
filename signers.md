@@ -13,7 +13,9 @@
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
+- [Momentum](https://momentumachines.com/): .sqlite, git
 - [Mergio](https://owliai.com/mergio): .md, git
+- [Miyo](https://miyo.md/): .md, mcp
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
@@ -22,11 +24,13 @@
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [Openza](https://openza.org/): .sqlite
 - [outl](https://outl.app/): .md
+- [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
+- [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
