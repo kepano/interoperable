@@ -2,6 +2,7 @@
 
 - [MarkdownPoint](https://markdownpoint.com/)
 - [mdbase](https://mdbase.dev/)
+- [MeetingWords](https://meetingwords.org/)
 - [Obsidian](https://obsidian.md/)
 - [Octarine](https://octarine.app/)
 - [OpenWhispr](https://openwhispr.com/)
