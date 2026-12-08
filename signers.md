@@ -24,6 +24,7 @@
 - [OpenMachine](https://openmachine.app/)
 - [OpenWhispr](https://openwhispr.com/)
 - [outl](https://outl.app/)
+- [Pixel Companion](https://pixelcompanion.tevinzhang.com/)
 - [Pompom](https://withpompom.com/)
 - [Relay](https://relay.md/)
 - [renCal](https://rencal.org/)
