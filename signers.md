@@ -20,6 +20,7 @@
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
+- [Openza](https://openza.org/): .sqlite
 - [outl](https://outl.app/): .md
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
