@@ -4,6 +4,7 @@
 - [Anisota](https://anisota.net/): atproto
 - [any](https://any.org/): any-sync
 - [Bind](https://bind.0data.app/): remotestorage, git
+- [Calculus](https://calculus.build/): .calculus, .json, .ifc, .saf, mcp
 - [Caldera](https://calderacanvas.com/): .md, .mmd
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
