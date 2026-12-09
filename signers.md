@@ -2,13 +2,19 @@
 
 - [AgentsORG](https://agents.org.in/): .yaml
 - [Anisota](https://anisota.net/): atproto
+- [any](https://any.org/): any-sync
+- [Bind](https://bind.0data.app/): remotestorage, git
+- [Caldera](https://calderacanvas.com/): .md, .mmd
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
+- [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [Fixnote](https://fixnote.space/): .sqlite, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
+- [GitSync.md](https://gitsync.md/): .md, git
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
@@ -29,17 +35,23 @@
 - [OpenMachine](https://openmachine.app/): .md
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [Openza Tasks](https://openza.org/tasks/): .sqlite
+- [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
+- [Ouroboros](https://github.com/ourostack/ouroboros): .md, .sqlite, .json, .jsonl, git, mcp, acp
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
 - [SilverBullet](https://silverbullet.md/): .md
+- [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
 - [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
+- [Treeline](https://treeline.world/): atproto, .gpx
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
 - [Voice Inbox](https://voiceinbox.com/): .md, git
+- [Vox.md](https://vox.isolated.tech/): .md, .yaml
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
+- [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git

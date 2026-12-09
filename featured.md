@@ -1,5 +1,6 @@
 # Featured
 
+- [any](https://any.org/)
 - [JSON Canvas](https://jsoncanvas.org/)
 - [MarkdownPoint](https://markdownpoint.com/)
 - [mdbase](https://mdbase.dev/)
