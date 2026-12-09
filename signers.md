@@ -41,6 +41,7 @@
 - [Pompom](https://withpompom.com/): .md, .yaml, git
 - [Relay](https://relay.md/): .md
 - [renCal](https://rencal.org/): .ics
+- [SageOx](https://sageox.ai/): .md, .json, .jsonl, .vtt, git, mcp
 - [SilverBullet](https://silverbullet.md/): .md
 - [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
