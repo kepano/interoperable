@@ -56,6 +56,7 @@
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [Vox.md](https://vox.isolated.tech/): .md, .yaml
 - [VT Code](https://github.com/vinhnx/vtcode): .md, .toml, .json, .jsonl, git, mcp, acp
+- [Worlds](https://docs.wazoo.dev/projects/worlds): .ttl, .jsonld, .nq, .md, sparql
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
 - [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
