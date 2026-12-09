@@ -9,6 +9,7 @@
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
 - [Doto](https://github.com/trevortomesh/doto): .doto
+- [Eigenheim](https://eigenheim.dev/): .md, .yaml
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [GitSync.md](https://gitsync.md/): .md, git
