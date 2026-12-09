@@ -18,6 +18,7 @@
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
+- [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
 - [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
