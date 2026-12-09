@@ -17,6 +17,7 @@
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [GitSync.md](https://gitsync.md/): .md, git
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
+- [Habitat](https://habitat.network): atproto
 - [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
