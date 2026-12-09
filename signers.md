@@ -29,6 +29,7 @@
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
+- [OpenNöe](https://opennoe.com/): .md, .jsonl
 - [OpenWhispr](https://openwhispr.com/): .md, .sqlite
 - [Openza Tasks](https://openza.org/tasks/): .sqlite
 - [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
