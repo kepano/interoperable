@@ -55,6 +55,7 @@
 - [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
 - [Symbiont](https://symbiont.dev): .symbi, .md, .toml, .json, .jsonl, .yaml, mcp, oats
 - [Synth Patch Source](https://source.synthpatch.io/): .json, .svg
+- [Text Drop Agent Memory](https://memory.textdrop.md/): .md, .txt
 - [Treeline](https://treeline.world/): atproto, .gpx
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
