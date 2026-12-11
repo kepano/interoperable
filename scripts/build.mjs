@@ -61,6 +61,7 @@ for (const { slug, main } of pages) {
 			.replace('<html lang="en">', `<html lang="${lang}"${rtl.has(lang) ? ' dir="rtl"' : ""}>`)
 			.replace("[/* languages */]", JSON.stringify(letters.map(l => l.lang)).replace(/,/g, ", "))
 			.replace('content="https://interoperable.md/">', `content="https://interoperable.md${path(lang, slug)}">`)
+			.replaceAll("/assets/og/en.png", `/assets/og/${existsSync(new URL(`site/assets/og/${lang}.png`, root)) ? lang : "en"}.png`)
 			.replace("<!-- alternates -->", alternates)
 			.replace("<!-- languages -->", menu)
 			.replace("<!-- featured -->", featured)

@@ -34,4 +34,4 @@ Exports, while useful, are only a representation of data. Interoperable means us
 
 ## Translations
 
-Each language is a Markdown file in [letter/](letter/), e.g. `letter/de.md` for [interoperable.md/de/](https://interoperable.md/de/). To preview, run `node scripts/build.mjs` and serve `site/`.
+Each language is a Markdown file in [letter/](letter/), e.g. `letter/de.md` for [interoperable.md/de/](https://interoperable.md/de/). To preview, run `node scripts/build.mjs` and serve `site/`. After changing a title or subtitle, run `node scripts/og.mjs <lang>` to redraw that language's social image; it needs Google Chrome.
