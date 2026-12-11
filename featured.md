@@ -11,3 +11,4 @@
 - [SilverBullet](https://silverbullet.md/)
 - [specgit](https://specgit.com/)
 - [Writer Computer](https://writer.computer/)
+- [Zettlr](https://www.zettlr.com/)
