@@ -65,3 +65,4 @@
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
 - [Zeku](https://zeku.dev/): .md, .mdx, .json, .yaml, git
+- [Zettlr](https://www.zettlr.com): .md, .tex, .textbundle, .json, .yaml, .pdf, git
