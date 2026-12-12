@@ -26,6 +26,7 @@
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Lichen](https://lichen.wiki/): .md, atproto
 - [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
+- [Lopecode](https://github.com/tomlarkworthy/lopecode): .html, atproto, mcp
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
 - [Maurice](https://www.chezmaurice.eu/): .md, .yaml, git, mcp
