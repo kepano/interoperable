@@ -35,6 +35,7 @@
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
 - [Mergio](https://owliai.com/mergio): .md, git
 - [Miyo](https://miyo.md/): .md, mcp
+- [Moods](https://usemoods.app/): .md, .yaml, .html, .jpg, .png, .gif, .webp, .mp4
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
