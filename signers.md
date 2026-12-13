@@ -37,6 +37,7 @@
 - [Miyo](https://miyo.md/): .md, mcp
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
+- [Nodus Compute](https://nodus-compute.ai/): .yaml, .json, git, mcp
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
