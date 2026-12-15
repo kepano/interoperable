@@ -14,7 +14,7 @@
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [Eigenheim](https://eigenheim.dev/): .md, .yaml
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
-- [Frames](https://github.com/microchipgnu/frames-monorepo/tree/main/packages/frame): .md, .yaml, .ndjson, git, mcp
+- [Frames](https://frames.ag/): mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
 - [GitSync.md](https://gitsync.md/): .md, git
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
