@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 33 280 330" role="img" aria-label="StateRoot">
+  <title>StateRoot</title>
+  <defs>
+    <clipPath id="stateroot-branches">
+      <path clip-rule="evenodd" d="M10 33H290V363H10Z
+        M125 235a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z
+        M21 70a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z
+        M201 67a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z
+        M231 168a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z
+      "/>
+    </clipPath>
+  </defs>
+  <g fill="none" stroke="#000">
+    <path clip-path="url(#stateroot-branches)" stroke-width="18" stroke-linejoin="round" d="M145 325 L145 235 L86 195 L86 150 L175 95 M86 150 L42 70 M145 235 L225 185 M175 95 L222 67 M225 185 L252 168"/>
+    <circle cx="145" cy="235" r="20" stroke-width="13"/>
+    <circle cx="42" cy="70" r="21" stroke-width="13"/>
+    <circle cx="222" cy="67" r="21" stroke-width="13"/>
+    <circle cx="252" cy="168" r="21" stroke-width="13"/>
+  </g>
+  <circle cx="145" cy="325" r="31" fill="#000"/>
+</svg>
