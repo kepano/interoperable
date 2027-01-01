@@ -8,6 +8,7 @@
 - [Calculus](https://calculus.build/): .calculus, .json, .ifc, .saf, mcp
 - [Caldera](https://calderacanvas.com/): .md, .mmd
 - [Cecil](https://cecil.app/): .md, .yaml
+- [Chain](https://chainpasswords.com/): .kdbx
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Cutdown](https://cutdownspec.org/): .cutdown
 - [Desk](https://desk.ouroboros.bot/): .md, .yaml, .base, git, mcp
