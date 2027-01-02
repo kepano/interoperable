@@ -48,6 +48,7 @@
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git
+- [product-agent](https://github.com/Oopercent/product-agent): .md, .json, .jsonl, git, mcp
 - [Protocol Chaos](https://github.com/chaos-xxl/protocol-chaos): .json, mcp
 - [Raw Memory](https://rawmemory.app/): .md, mcp
 - [Relay](https://relay.md/): .md
